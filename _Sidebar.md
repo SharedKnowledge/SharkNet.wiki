@@ -8,11 +8,10 @@
 
 ## FAQ
 [German][faq-de]  
-[Security German][faq-sec-de]  
 
 ## Contribute
-[Dependencies and Structure][.]  
-[Install tools][.]  
+[Dependencies and Structure][dependencies]  
+[Install Framework][install-fw]  
 
 [home]: ./Home
 [faq-sec-de]: ./FAQ-German-Security
@@ -20,3 +19,5 @@
 [about]: ./About
 [install]: ./Install
 [howto]: ./HowTo
+[install-fw]: ./Install-Framework
+[dependencies]: ./Dependencies-and-Structure
