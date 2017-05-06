@@ -1,6 +1,6 @@
 ## About SharkNet
-[About][about]  
 [Home][home]  
+[About][about]  
 
 ## Install
 [How to install][install]  
