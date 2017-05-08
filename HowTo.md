@@ -29,11 +29,11 @@ Creating a new Profile consists of three things. You need to choose a Name for y
 After those things are added you will be guarded to the next section. This one ist far more advanced then the one before. This Time you will be asked for all the information regarding your mail account. There are fields for your mail itself, your SMTP and POP3 Username, password and server domain. This step is optional. You can proceed without using the mail, but this will just allow you to chat with users nearby!
 ### Navigation
 After your Account was created or your old account was regenerated you can access the Navigation by pressing the so called *Burger menu* on the top left corner of the app or swiping from the left edge of your smartphone to the right. The Navigation will inherit all the components previously mentioned.  
-**TODO IMAGE OF NAVIGATION!!!** 
+[[/images/navigation.png|width=300px]]
 ### Radar
 The first Component visible after loading the Account will be the Radar component.
 The Radar will show you all Users nearby. Their Names and the last time you have seen them will be displayed on the screen. By clicking on one of the entries you will start a new Chat with the User.  
-**TODO IMAGE OF RADAR!!! MIN. 2 USERS**
+[[/images/radar.png|width=300px]]
 ### Chat
 [[/images/chat_list.png|width=300px]]
 [[/images/chat_new.png|width=300px]]  
@@ -50,7 +50,7 @@ There will be:
 
 The red triangle means that the Message or further the Author of the Message has not signed the Message. So we do net know if this is really the User he/she tells he/she is. The grey Triangle displays that this Message has a Signature of the Author attached, but we can not confirm that this Signature is not a fake. The green Shield however shows that there is a Signature and that we can approve it. So this whole message can be verified!  
 [[/images/chat_detail_contact_lc.png|width=300px]]
-[[/images/chat_detail_messag_lc.png|width=300px]]
+[[/images/chat_detail_message_lc.png|width=300px]]
 [[/images/message_detail.png|width=300px]]  
 We also added the possibility to long click on either the Messages or the Users. Both will pop up a menu to further actions.
 ### Contacts
