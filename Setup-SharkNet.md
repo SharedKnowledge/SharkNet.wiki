@@ -1,13 +1,3 @@
-## Components of the App  
-The App is composed of multiple components:
-* Startup
-* Chat
-* Contacts
-* Radar
-* PKI
-* NFC (Key Exchange)
-
-### Startup
 [[/images/startup.png|width=300px]]   
 The Startup allows you to create or choose an existing profile (During he stage of the pre-alpha version, using an existing profile is not possible).
 Creating a new Profile consists of three things. You need to choose a Name for your profile and you can set an Image to be displayed as your profile image.  
