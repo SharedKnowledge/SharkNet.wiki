@@ -61,8 +61,9 @@ Encryption makes no difference. It is the pattern that counts despite
 the actual content: Who talked to whom, where and when? 
 
 That data is the feed of that
-Big Data Analysis thing what became a major monetary fundament 
-of a few numbers of huge IT companies. It's pretty obvious that those 
+Big Data Analysis thing what became a major fundament 
+of a few numbers of huge IT companies and important tool for intelligence agencies. 
+It's pretty obvious that those 
 analysis results are valuable. Just have a look into the balance of one
 of the big IT concerns in that market.
 
