@@ -118,7 +118,8 @@ and let us know of failures. We try (!) to fix it soon. Or better: Join us,
 fork the project or just adopt/steel the idea. We think our IT world could 
 use some alternatives.
 
-Thomas Schwotzer
+Thomas Schwotzer<br/>
+May, 15th 2017<br/>
 Berlin / Germany
 
 <a href="https://www.linkedin.com/in/thomasschwotzer/">https://www.linkedin.com/in/thomasschwotzer/</a><br/>
