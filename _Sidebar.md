@@ -7,7 +7,7 @@
 [Technologies][Technologies]  
 
 ## Components
-[Overview][Components]  
+[Overview][Overview]  
 [Set up][Setup]  
 [Contacts][Contacts]  
 [Radar][Radar]  
@@ -27,7 +27,7 @@
 [about]: ./About
 [install]: ./Install
 [Technologies]: ./Technologies
-[Components]: ./Components
+[Overview]: ./Components
 [Setup]: ./Setup SharkNet
 [Contacts]: ./Contacts
 [Radar]: ./Radar
