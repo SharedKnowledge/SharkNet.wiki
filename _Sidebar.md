@@ -8,7 +8,7 @@
 
 ## Components
 [Set up][setup]  
-[Profile][profile]  
+[Contacts][profile]  
 [Radar][radar]  
 [Chat][chat]  
 [Security][security]  
