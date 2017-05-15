@@ -95,7 +95,7 @@ SharkNet instances. That is helpful in reagions without an IT communication
 infrastructure. It leaves no traces in Internet at all.
 
 We haven't yet thought about business plans. Social network analysis is not
-an options due to the lack of social networks data. We like that :)
+an options due to the lack of social network data. We like that :)
 
 We know a lot of things which are not working. 
 We appreciate any help and encouragement. Check that software out
