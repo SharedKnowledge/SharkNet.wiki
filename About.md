@@ -73,9 +73,13 @@ if possible. We use e-mail. Choose your favorite (and trusted)
 mail provider. Change it as often as you like.
 
 SharkNet is just an application. There is no SharkNet server, no SharkNet
-company. It is virtually impossible to track messages. There is not even
-a SharkNet network - from a technical perspective. SharkNet can work
-with or without Internet.
+company. From a technical perspective, there is not even
+a SharkNet network. SharkNet is like human communication. We can talk
+when we meet. We can send letters or stick notes on our doors.
+That spans a human network.
+
+SharkNet supports human network instead of luring people into
+a Web application.
 
 There is no business plan. And there is no SharkNet company. It is build
 at HTW Berlin with help of IFAF institute in Berlin, Scout24 and Cleopa GmbH.
@@ -86,6 +90,9 @@ Expect a proof instead. Expect a software that proofs an alternative.
 
 * Social networks can work without a server.
 * Social networks can comply to privacy.
+* SharkNet can work even without Internet by routing messages over peoples 
+SharkNet instances. That is helpful in reagions without an IT communication
+infrastructure. It leaves no traces no traces in Internet at all.
 
 We haven't yet thought about business plans. Social network analysis is not
 an options due to the lack of social networks data. We liek that :)
