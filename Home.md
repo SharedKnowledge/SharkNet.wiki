@@ -86,10 +86,13 @@ SharkNet is just an application. There is no SharkNet server, no SharkNet
 company. From a technical perspective, there is not even
 a SharkNet network. SharkNet is like human communication. We can talk
 when we meet. We can send letters or stick notes on our doors.
-That spans a human network.
+That spans a human network since acient time. Those networks are invisible
+until we tell each other.
 
 SharkNet supports human networks instead of luring people into
-a Web application.
+Web applications which make a lot money out of observing our social 
+interaction (which could be also called _stalking_ if we would be a
+bit polemic)
 
 There is no business plan. And there is no SharkNet company. It is build
 at HTW Berlin with help of IFAF institute in Berlin, Scout24 and Cleopa GmbH.
