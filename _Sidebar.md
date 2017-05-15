@@ -9,7 +9,7 @@
 ## Components
 [Overview][Overview]  
 [Set up][Setup]  
-[Contacts][Contact]  
+[Contacts][Contacts]  
 [Radar][Radar]  
 [Chat][Chat]  
 [Security][Security]  
@@ -29,7 +29,7 @@
 [Technologies]: ./Technologies
 [Overview]: ./Overview
 [Setup]: ./Setup
-[Profile]: ./Profile
+[Contacts]: ./Contacts
 [Radar]: ./Radar
 [Chat]: ./Chat
 [Security]: ./Security
