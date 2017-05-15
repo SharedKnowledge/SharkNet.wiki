@@ -7,6 +7,7 @@
 [How to use][howto]  
 
 ## Components
+[Overview][componentOverview]  
 [Set up][setup]  
 [Contacts][profile]  
 [Radar][radar]  
@@ -26,6 +27,7 @@
 [about]: ./About
 [install]: ./Install
 [howto]: ./HowTo
+[componentOverview]: ./componentOverview
 [setup]: ./setup
 [profile]: ./profile
 [radar]: ./radar
