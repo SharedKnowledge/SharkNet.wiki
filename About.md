@@ -106,7 +106,7 @@ use some alternatives.
 Thomas Schwotzer
 Berlin / Germany
 
-<a href="https://www.linkedin.com/in/thomasschwotzer/">https://www.linkedin.com/in/thomasschwotzer/</a>
+<a href="https://www.linkedin.com/in/thomasschwotzer/">https://www.linkedin.com/in/thomasschwotzer/</a><br/>
 <a href="https://www.xing.com/profile/Thomas_Schwotzer">https://www.xing.com/profile/Thomas_Schwotzer</a>
 <a href="https://www.htw-berlin.de/hochschule/personen/person/?eid=3665">https://www.htw-berlin.de/hochschule/personen/person/?eid=3665/</a>
 <a href="http://www.sharksystem.net">http://www.sharksystem.net</a>
