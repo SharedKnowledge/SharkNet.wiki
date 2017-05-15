@@ -55,7 +55,7 @@ of a few numbers of huge IT companies. It's pretty obvious that those
 analysis results are valuable. Just have a look into the balance of one
 of the big IT concerns in that market.
 
-That is not a complaint. It just a appeal: Be aware what
+That is not a complaint. It just an appeal: Be aware what
 we are doing. We should recognize the simple fact that the costs
 of social networks apps (and all those nice emoticons) are much lower
 than the worth of our communication behavior. We should continue doing
