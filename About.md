@@ -61,11 +61,12 @@ of social networks apps (and all those nice emoticons) are far less
 expensive than our communication behaviour. We should continue doing
 that if we agree with that bargain.
 
-SharkNet is a proof. It is a simple app; not even a even very sophisticated.
-It has not even a release number higher than zero. We haven't yet managed
+SharkNet is a proof. It is a simple app; not even a sophisticated one.
+It has a release number higher lower than one. We haven't yet managed
 to support emoticons. There a still a lot of bugs in there.
 
-But SharkNet is a social app that works with the spirit of Internet.
+But we are proud of it because SharkNet is a social app that works with the 
+spirit of Internet:
 There is no server. The best data route is figured out each time a
 message is send. We use spontaneous networks like Bluetooth and Wifi-direct
 if possible. We use encrypted e-mail. Choose your favorite (and trusted)
