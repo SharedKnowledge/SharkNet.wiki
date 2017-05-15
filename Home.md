@@ -36,10 +36,14 @@ be routed over a single server? That's not the Internet idea.
 Is it really _normal_
 and _inevitable_ that users on a continent cannot exchange messages
 any longer if a server on another continent shuts down or is under a
-denial of service attack?
+denial of service attack? Is it really useful or convinient, that users 
+in one country cannot exchange messages if somebody has the power 
+to cut Internet connections to another countries or just block 
+connections to some servers?
 
 Internet technology gives a clear answer: Of course not; what an 
-insanity ;) Internet would say: Choose another route.
+insanity ;) Internet would say: Choose another route. And:
+Don't produce a single point of failure.
 
 And from a legal perspective: Is it really _necessary_ or legal 
 that our service provider literaly knows anything about any of our 
