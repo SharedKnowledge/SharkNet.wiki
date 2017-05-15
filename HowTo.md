@@ -1,7 +1,19 @@
 This wiki entry will explain how the SharkNet app can be used and what you can or should expect.
 
 ## Technologies
-The app uses multiple technologies to achieve functionalities of a social network. All in all we are using mainly *four* different technologies. **Mail, Wifi-Direct, Bluetooth and NFC**.
+We try to use any communication protocol provided by a mobile phone to exchange data.
+Currently, *four* different technologies are supported (and used): **Mail, Wifi-Direct, Bluetooth and NFC**.
+
+Wifi-Direct, Bluetooth and NFC are technologies to create a spontaneous lokal networks. Those networks have
+a radius of under a centimeter (NFC) up to a hundred meters (WLAN). Sending data in lokal networks
+requires no IT communication infrastructure (no Internet provider). That means, it is free of
+charge and no digital traces are produced but on the mobiles phones.
+
+Whenever possible, SharkNet uses lokal networks.
+
+Larger distances are bridged by e-mail or by a SharkNet hop protocol which isn't yet implemented.
+Have a look for details on communication protocols on that page.
+
 ### Mail
 We are using Mail to send or retrieve Message if the users are not in the range to create an ad-Hoc network. *But why are we using the Mail Technology and not a normal Server to exchange the data?* The answer is that by forcing the user to enter the complete Mail Settings and even different Mail provider we can achieve that the messages will be send and retrieved by multiple servers an not just a single one. So it will be not that easy to restore a chat protocol if the messages are lying on different servers. That a decentralized Approach. During the Alpha phase we are allowing even the biggest Mail provider, but withing the next Releases we want to disallow the usage of theses providers. E.g. if all the users end up using their Google Mail to send their messages in SharkNet, all the chat conversations will be stored or leastwise send and retrieved on Google Servers. This is not the Approach we are aiming for.      
 ### Wifi-Direct
