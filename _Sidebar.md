@@ -4,15 +4,15 @@
 
 ## Install
 [How to install][install]  
-[Technologies][howto]  
+[Technologies][Technologies]  
 
 ## Components
-[Overview][componentOverview]  
-[Set up][setup]  
-[Contacts][profile]  
-[Radar][radar]  
-[Chat][chat]  
-[Security][security]  
+[Overview][Overview]  
+[Set up][Setup]  
+[Contacts][Contact]  
+[Radar][Radar]  
+[Chat][Chat]  
+[Security][Security]  
 
 ## FAQ
 [German][faq-de]  
@@ -27,11 +27,11 @@
 [about]: ./About
 [install]: ./Install
 [howto]: ./HowTo
-[componentOverview]: ./componentOverview
-[setup]: ./setup
-[profile]: ./profile
-[radar]: ./radar
-[chat]: ./chat
-[security]: ./security
+[componentOverview]: ./Overview
+[setup]: ./Setup
+[profile]: ./Profile
+[radar]: ./Radar
+[chat]: ./Chat
+[security]: ./Security
 [install-fw]: ./Install-Framework
 [dependencies]: ./Dependencies-and-Structure
