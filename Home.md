@@ -38,10 +38,10 @@ and _inevitable_ that users on one continent cannot exchange messages
 any longer if a server on another continent shuts down or is under a
 denial of service attack? 
 
-Is it really useful or convinient, that users 
+Is it really useful or convenient, that users 
 in one country cannot exchange messages if somebody has the power 
-to cut Internet connections to another countries or just block 
-connections to some servers abroad?
+to cut Internet connections to another countries or block 
+connections to just some servers abroad?
 
 Internet technology gives a clear answer: Of course not; what an 
 insanity ;) Internet would say: Choose another route. And:
