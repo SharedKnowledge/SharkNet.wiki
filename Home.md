@@ -110,7 +110,7 @@ Expect a proof instead. Expect a software that proofs an alternative.
 SharkNet instances. That is helpful in regions without an IT communication
 infrastructure (natural disaster, war, ..). 
 * When using lokal networks only, SharkNet leaves no digital traces but
-on the mobiles phones. Observing communications pattern becomes really 
+on the mobiles phones. Observing communication patterns becomes really 
 difficult.
 
 We haven't yet thought about business plans. Social network analysis is not
