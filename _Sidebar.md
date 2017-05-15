@@ -1,5 +1,5 @@
 ## About SharkNet
-[Introduction][home]  
+[Introduction][Introduction]  
 
 ## Install
 [How to install][install]  
@@ -20,7 +20,7 @@
 [Dependencies and Structure][dependencies]  
 [Install Framework][install-fw]  
 
-[home]: ./Home
+[Introduction]: ./Introduction
 [faq-sec-de]: ./FAQ-German-Security
 [faq-de]: ./FAQ-German
 [about]: ./About
