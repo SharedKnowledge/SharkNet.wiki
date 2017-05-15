@@ -28,7 +28,7 @@
 [install]: ./Install
 [Technologies]: ./Technologies
 [Overview]: ./Components
-[Setup]: ./Setup SharkNet
+[Setup]: ./SetupSharkNet
 [Contacts]: ./Contacts
 [Radar]: ./Radar
 [Chat]: ./Chat
