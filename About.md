@@ -29,22 +29,48 @@ phones and all those upcomming Internet of Thing gadgets. Internet
 was designed as decentralized system. Data will find their way as long as a 
 single route exists between sender and receiver.
 
-Centralized social apps work differently. There is a server somewhere.
-Each message is routed over that server. That server is aware where
-we are and with whom we communicate at what time. That's a nice basis
-for a business plan but neither useful from a technical or legal 
-perspective.
-
-Why creating a bootleneck with that server? Why must any message 
+Why creating a bootleneck with those social network servers? Why must any message 
 be routed over a single server? That's not the Internet idea. 
 
 Internet idea is: Use that connection which is on hand and best suited
 in that current situation.
 
 Is it really _normal_
-and _inevitable_ that users in e.g. Europe cannot exchange messages
-any longer if a server in the US shuts down? 
+and _inevitable_ that users on a continent cannot exchange messages
+any longer if a server on another continent shuts down or is under a
+denial of service attack?
 
 Internet technology give a clear answer: Of course not; what an 
 insanity ;) Internet would say: Choose another route.
 
+And from a legal perspective: Is it really _necessary_ or legal 
+that our service provider literaly knows anything about any of our 
+activities? 
+
+Embrace this: Each message is routed over a server. Server provider
+knows time and sender and receiver of each message. It's is not
+complicated to figure out location. Encryption makes no difference.
+
+Our data are the feed of what social networks analysis of that
+Big Data Analysis thing what became a major monetary fundament 
+of a few numbers of companies. It's pretty obvious that those analysis
+results are valuable. Just have a look into the balance of one
+of the huge IT companies in that market.
+
+That is not a complaint. It just a call: We should be aware what
+we are doing. We should recognize the simple fact that the costs
+of social networks apps (and all those nice emoticons) are far less
+expensive than our communication behaviour. We should continue doing
+that if we agree with that bargain.
+
+SharkNet is a proof. It is a simple app; not even a even very sophisticated.
+It has not even a release number higher than zero. We haven't yet managed
+to support emoticons. There a still a lot of bugs in there.
+
+But SharkNet is a social app that works with the spirit of Internet.
+There is no server. The best data route is figured out each time a
+message is send. We use spontaneous networks like Bluetooth and Wifi-direct
+if possible. We use encrypted e-mail. Choose your favorite (and trusted)
+mail provider. Change it as often as you like. 
+
+SharkNet is just an application. It does not force you into any network.
