@@ -57,7 +57,7 @@ knows time, sender and receiver of each message. Senders' and receivers'
 location can be figured out quite easily. 
 
 Encryption makes no difference. It is the pattern that counts:
-How talked to whom, where and when? 
+Who talked to whom, where and when? 
 
 That data is the feed of that
 Big Data Analysis thing what became a major monetary fundament 
