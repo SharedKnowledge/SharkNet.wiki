@@ -68,9 +68,9 @@ to support emoticons. There a still a lot of bugs in there.
 But we are proud of it because SharkNet is a social app that works with the 
 spirit of Internet:
 There is no server. The best data route is figured out each time a
-message is send. We use spontaneous networks like Bluetooth and Wifi-direct
-if possible. We use encrypted e-mail. Choose your favorite (and trusted)
-mail provider. Change it as often as you like. 
+message is sent. We use spontaneous networks like Bluetooth and Wifi-direct
+if possible. We use e-mail. Choose your favorite (and trusted)
+mail provider. Change it as often as you like.
 
 SharkNet is just an application. There is no SharkNet server, no SharkNet
 company. It is virtually impossible to track messages. There is not even
