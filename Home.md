@@ -68,8 +68,8 @@ of the big IT concerns in that market.
 That is not a complaint. It just an appeal: Be aware what
 we are doing. We should recognize the simple fact that the costs
 of social networks apps (and all those nice emoticons) are much lower
-than the worth of our communication behavior. We should continue doing
-that if we agree with that bargain.
+than the worth of knowledge our social behavior. We should understand
+that bargain first. Than we can continue if we like.
 
 SharkNet is a proof. It is a simple app, not even a sophisticated one.
 It has a release number lower than one. We haven't yet managed
