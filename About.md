@@ -73,4 +73,26 @@ message is send. We use spontaneous networks like Bluetooth and Wifi-direct
 if possible. We use encrypted e-mail. Choose your favorite (and trusted)
 mail provider. Change it as often as you like. 
 
-SharkNet is just an application. It does not force you into any network.
+SharkNet is just an application. There is no SharkNet server, no SharkNet
+company. It is virtually impossible to track messages. There is not even
+a SharkNet network - from a technical perspective. SharkNet can work
+with or without Internet.
+
+There is no business plan. And there is no SharkNet company. It is build
+at HTW Berlin with help of IFAF institute in Berlin, Scout24 and Cleopa GmbH.
+(Former) students implemented that piece of software with a lot of efforts
+and enthusiasm. Don't expected a perfect software.
+
+Expect a proof instead. Expect a software that proofs an alternative.
+
+* Social networks can work without a server.
+* Social networks can comply to privacy.
+
+We haven't yet thought about business plans. Social network analysis is not
+an options due to the lack of social networks data. We liek that :)
+
+We appreciate any help and encouragement. Check that software out
+and let us know of failures. We try to fix it soon. Or better: Join us,
+fork the project or just adopt the idea. We think we could use alternatives.
+
+
