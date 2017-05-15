@@ -4,7 +4,7 @@ It is not even sophisticated software and we know a lot of bugs.<br/>
 SharkNet is a working proof.
 
 It proofs that a social network can work without a server. 
-It proofs that social networks app can comply to (e.g. privacy) laws
+It proofs that social network apps can comply to (e.g. privacy) laws
 even in Europe.
 
 A lack of servers does not imply lack of functionality.
