@@ -20,7 +20,7 @@
 [Dependencies and Structure][dependencies]  
 [Install Framework][install-fw]  
 
-[Introduction]: ./Introduction
+[Introduction]: ./Home
 [faq-sec-de]: ./FAQ-German-Security
 [faq-de]: ./FAQ-German
 [about]: ./About
