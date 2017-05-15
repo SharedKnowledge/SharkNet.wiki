@@ -56,8 +56,8 @@ Embrace this: Each message is routed over a server. Server provider
 knows time, sender and receiver of each message. Senders' and receivers'
 location can be figured out quite easily. 
 
-Encryption makes no difference. It is the pattern that counts:
-Who talked to whom, where and when? 
+Encryption makes no difference. It is the pattern that counts despite
+the actual content: Who talked to whom, where and when? 
 
 That data is the feed of that
 Big Data Analysis thing what became a major monetary fundament 
