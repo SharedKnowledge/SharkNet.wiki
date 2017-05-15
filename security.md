@@ -1,4 +1,3 @@
-ng|width=300px]]
 ### NFC
 [[/images/nfc.png|width=300px]]  
 As previously described the NFC Technology will be used as the way the exchange the keys. To use this method both Users need to have the App opened with the NFC Component. One of these Users needs to Initiate the Exchange by Pressing the Button. **It is important that just ONE! of the Users has to press the Button.**
