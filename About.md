@@ -102,3 +102,7 @@ We appreciate any help and encouragement. Check that software out
 and let us know of failures. We try (!) to fix it soon. Or better: Join us,
 fork the project or just adopt/steel the idea. We think our IT world could 
 use some alternatives.
+
+That's me on a social network ;)
+<a href="https://www.linkedin.com/in/thomasschwotzer/">Thomas Schwotzer @ Berlin / Germany</a>
+
