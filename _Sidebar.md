@@ -4,7 +4,7 @@
 
 ## Install
 [How to install][install]  
-[How to use][howto]  
+[Technologies][howto]  
 
 ## Components
 [Overview][componentOverview]  
