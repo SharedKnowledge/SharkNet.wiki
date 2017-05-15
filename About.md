@@ -62,7 +62,7 @@ expensive than our communication behaviour. We should continue doing
 that if we agree with that bargain.
 
 SharkNet is a proof. It is a simple app; not even a sophisticated one.
-It has a release number higher lower than one. We haven't yet managed
+It has a release number lower than one. We haven't yet managed
 to support emoticons. There a still a lot of bugs in there.
 
 But we are proud of it because SharkNet is a social app that works with the 
