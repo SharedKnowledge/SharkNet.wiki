@@ -26,5 +26,10 @@
 [about]: ./About
 [install]: ./Install
 [howto]: ./HowTo
+[setup]: ./setup
+[profile]: ./profile
+[radar]: ./radar
+[chat]: ./chat
+[security]: ./security
 [install-fw]: ./Install-Framework
 [dependencies]: ./Dependencies-and-Structure
