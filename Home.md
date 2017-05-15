@@ -1,6 +1,6 @@
 SharkNet is not a compatition to well-known social network applications.
-SharkNet is a proof an technological alternative which has legal, commercial 
-and maybe social implications.
+
+SharkNet is a proof.
 
 It proofs that a social network can work without a server. 
 It proofs that social networks app can comply to (e.g. privacy) laws
