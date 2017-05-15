@@ -6,44 +6,47 @@ It proofs that a social network can work without a server.
 It proofs that social networks app can comply to (e.g. privacy) laws
 even in Europe.
 
-A lack of a server does not imply lack of functionality for users.
-A lack of a server implies that mis-use of private social data
-becomes nearly impossible, though. A lack of server also implies that
-the usual business plans cannot be applied.
+A lack of servers does not imply lack of functionality.
+A lack of servers implies that misuse of private data
+becomes nearly impossible, though. A lack of servers also implies that
+the usual social network business plans cannot be applied.
 
 Commercial social
-network app are more or less free charge on the first glimp.
-They are payed indirectly. They are payed with user data. 
-Users data are analyzed. Analysis results are sold to parties
+network apps are more or less free charge on the first glimpse.
+They are payed indirectly. They are payed with users' private data
+which are analyzed. The results are sold to parties
 who can pay for it. 
 
 That's ok if user willingly agree.
 That's ok if we have alternatives and users can choose.
 
-Unfortunately, there are rumours telling us that social apps
+Unfortunately, there are rumors telling us that social apps
 must work that way. We were told there is no alternative to a huge 
 server farm providing services like social network apps.
 
 That's not true. Internet is the daily proof since 1970. 
 Internet allows communication between computers, laptops, mobile
-phones and all those upcomming Internet of Thing gadgets. Internet
+phones and all those upcomming IoT (Internet of Thing) gadgets. Internet
 was designed as decentralized system. Data find their way as long as a 
 single route exists between sender and receiver.
 
-Why creating a bootleneck with those social network servers? Why must any message 
-be routed over a single server? That's not the Internet idea. 
+Why creating a bootleneck with those social network servers? Why must 
+any message be routed over a single server? That's not the Internet idea. 
 
 Is it really _normal_
-and _inevitable_ that users on a continent cannot exchange messages
+and _inevitable_ that users on one continent cannot exchange messages
 any longer if a server on another continent shuts down or is under a
-denial of service attack? Is it really useful or convinient, that users 
+denial of service attack? 
+
+Is it really useful or convinient, that users 
 in one country cannot exchange messages if somebody has the power 
 to cut Internet connections to another countries or just block 
-connections to some servers?
+connections to some servers abroad?
 
 Internet technology gives a clear answer: Of course not; what an 
 insanity ;) Internet would say: Choose another route. And:
-Don't produce a single point of failure.
+Don't produce a single point of failure. Never rely on a single
+server if possible.
 
 And from a legal perspective: Is it really _necessary_ or legal 
 that our service provider literaly knows anything about any of our 
