@@ -6,6 +6,13 @@
 [How to install][install]  
 [How to use][howto]  
 
+## Components
+[Set up][setup]  
+[Profile][profile]  
+[Radar][radar]  
+[Chat][chat]  
+[Security][security]  
+
 ## FAQ
 [German][faq-de]  
 
