@@ -86,8 +86,9 @@ SharkNet is just an application. There is no SharkNet server, no SharkNet
 company. From a technical perspective, there is not even
 a SharkNet network. SharkNet is like human communication. We can talk
 when we meet. We can send letters or stick notes on our doors.
-That spans a human network since acient time. Those networks are invisible
-until we tell each other.
+In that way we span a human network since ancient times. 
+Those human networks are even invisible until we - willingly - tell 
+each other.
 
 SharkNet supports human networks instead of luring people into
 Web applications which make a lot money out of observing our social 
