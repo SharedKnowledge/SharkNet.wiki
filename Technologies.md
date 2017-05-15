@@ -1,7 +1,4 @@
-This wiki entry will explain how the SharkNet app can be used and what you can or should expect.
-
-## Technologies
-We try to use any communication protocol provided by a mobile phone to exchange data.
+We use any communication protocol provided by a mobile phone to exchange data.
 Currently, *four* different technologies are supported (and used): **Mail, Wifi-Direct, Bluetooth and NFC**.
 
 Wifi-Direct, Bluetooth and NFC are technologies to create spontaneous lokal networks. Those networks have
