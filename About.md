@@ -7,8 +7,8 @@ even in Europe.
 
 A lack of a server does not imply lack of functionality for users.
 A lack of a server implies that mis-use of private social data
-becomes nearly impossible. A lack of server also implies that
-the usual business plans cannot be applied. 
+becomes nearly impossible, though. A lack of server also implies that
+the usual business plans cannot be applied.
 
 Commercial social
 network app are more or less free charge on the first glimp.
@@ -21,19 +21,16 @@ That's ok if we have alternatives and users can choose.
 
 Unfortunately, there are rumours telling us that social apps
 must work that way. We were told there is no alternative to a huge 
-server farm providing services like network apps.
+server farm providing services like social network apps.
 
 That's not true. Internet is the daily proof since 1970. 
 Internet allows communication between computers, laptops, mobile
 phones and all those upcomming Internet of Thing gadgets. Internet
-was designed as decentralized system. Data will find their way as long as a 
+was designed as decentralized system. Data find their way as long as a 
 single route exists between sender and receiver.
 
 Why creating a bootleneck with those social network servers? Why must any message 
 be routed over a single server? That's not the Internet idea. 
-
-Internet idea is: Use that connection which is on hand and best suited
-in that current situation.
 
 Is it really _normal_
 and _inevitable_ that users on a continent cannot exchange messages
@@ -45,19 +42,20 @@ insanity ;) Internet would say: Choose another route.
 
 And from a legal perspective: Is it really _necessary_ or legal 
 that our service provider literaly knows anything about any of our 
-activities? 
+activities?
 
 Embrace this: Each message is routed over a server. Server provider
-knows time and sender and receiver of each message. It's is not
-complicated to figure out location. Encryption makes no difference.
+knows time, sender and receiver of each message. It's is not
+complicated to figure out location. Encryption makes no difference
+by the way.
 
-Our data are the feed of what social networks analysis of that
+Our data is the feed of that
 Big Data Analysis thing what became a major monetary fundament 
-of a few numbers of companies. It's pretty obvious that those analysis
-results are valuable. Just have a look into the balance of one
-of the huge IT companies in that market.
+of a few numbers of huge IT companies. It's pretty obvious that those 
+analysis results are valuable. Just have a look into the balance of one
+of the big IT concerns in that market.
 
-That is not a complaint. It just a call: We should be aware what
+That is not a complaint. It just a appeal: Be aware what
 we are doing. We should recognize the simple fact that the costs
 of social networks apps (and all those nice emoticons) are far less
 expensive than our communication behaviour. We should continue doing
