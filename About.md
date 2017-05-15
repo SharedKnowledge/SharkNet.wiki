@@ -78,7 +78,7 @@ a SharkNet network. SharkNet is like human communication. We can talk
 when we meet. We can send letters or stick notes on our doors.
 That spans a human network.
 
-SharkNet supports human network instead of luring people into
+SharkNet supports human networks instead of luring people into
 a Web application.
 
 There is no business plan. And there is no SharkNet company. It is build
