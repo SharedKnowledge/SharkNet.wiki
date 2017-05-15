@@ -37,7 +37,7 @@ and _inevitable_ that users on a continent cannot exchange messages
 any longer if a server on another continent shuts down or is under a
 denial of service attack?
 
-Internet technology give a clear answer: Of course not; what an 
+Internet technology gives a clear answer: Of course not; what an 
 insanity ;) Internet would say: Choose another route.
 
 And from a legal perspective: Is it really _necessary_ or legal 
