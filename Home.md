@@ -73,7 +73,7 @@ that bargain first. Than we can continue if we like.
 
 SharkNet is a proof. It is a simple app, not even a sophisticated one.
 It has a release number lower than one. We haven't yet managed
-to support emoticons. There a still a lot of bugs in there.
+to support emoticons. There are still a lot of bugs in there.
 
 But we are proud of it because SharkNet is a social app that works with the 
 spirit of Internet:
@@ -87,8 +87,8 @@ company. From a technical perspective, there is not even
 a SharkNet network. SharkNet is like human communication. We can talk
 when we meet. We can send letters or stick notes on our doors.
 In that way we span a human network since ancient times. 
-Those human networks are even invisible until we - willingly - tell 
-each other.
+These human networks are even invisible until we - hopefully willingly - 
+tell each other.
 
 SharkNet supports human networks instead of luring people into
 Web applications which make a lot money out of observing our social 
@@ -105,8 +105,9 @@ Expect a proof instead. Expect a software that proofs an alternative.
 * Social networks can work without a server.
 * Social networks can comply to privacy.
 * SharkNet can work even without Internet by routing messages over peoples 
-SharkNet instances. That is helpful in reagions without an IT communication
-infrastructure. It leaves no traces in Internet at all.
+SharkNet instances. That is helpful in regions without an IT communication
+infrastructure (natural disaster, war, ..). 
+* Using lokal networks only leaves no traces in Internet at all.
 
 We haven't yet thought about business plans. Social network analysis is not
 an options due to the lack of social network data. We like that :)
