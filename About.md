@@ -92,13 +92,13 @@ Expect a proof instead. Expect a software that proofs an alternative.
 * Social networks can comply to privacy.
 * SharkNet can work even without Internet by routing messages over peoples 
 SharkNet instances. That is helpful in reagions without an IT communication
-infrastructure. It leaves no traces no traces in Internet at all.
+infrastructure. It leaves no traces in Internet at all.
 
 We haven't yet thought about business plans. Social network analysis is not
-an options due to the lack of social networks data. We liek that :)
+an options due to the lack of social networks data. We like that :)
 
+We know a lot of things which are not working. 
 We appreciate any help and encouragement. Check that software out
-and let us know of failures. We try to fix it soon. Or better: Join us,
-fork the project or just adopt the idea. We think we could use alternatives.
-
-
+and let us know of failures. We try (!) to fix it soon. Or better: Join us,
+fork the project or just adopt/steel the idea. We think our IT world could 
+use some alternatives.
