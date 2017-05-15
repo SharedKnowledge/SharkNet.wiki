@@ -84,7 +84,7 @@ a Web application.
 There is no business plan. And there is no SharkNet company. It is build
 at HTW Berlin with help of IFAF institute in Berlin, Scout24 and Cleopa GmbH.
 (Former) students implemented that piece of software with a lot of efforts
-and enthusiasm. Don't expected a perfect software.
+and enthusiasm. Don't expect a perfect software.
 
 Expect a proof instead. Expect a software that proofs an alternative.
 
