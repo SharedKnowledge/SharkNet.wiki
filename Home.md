@@ -49,15 +49,17 @@ Don't produce a single point of failure. Never rely on a single
 server if possible.
 
 And from a legal perspective: Is it really _necessary_ or legal 
-that our service provider literaly knows anything about any of our 
+that our service providers literaly knows anything about any of our 
 activities?
 
 Embrace this: Each message is routed over a server. Server provider
-knows time, sender and receiver of each message. It's is not
-complicated to figure out location. Encryption makes no difference
-by the way.
+knows time, sender and receiver of each message. Senders' and receivers'
+location can be figured out quite easily. 
 
-Our data is the feed of that
+Encryption makes no difference. It is the pattern that counts:
+How talked to whom, where and when? 
+
+That data is the feed of that
 Big Data Analysis thing what became a major monetary fundament 
 of a few numbers of huge IT companies. It's pretty obvious that those 
 analysis results are valuable. Just have a look into the balance of one
