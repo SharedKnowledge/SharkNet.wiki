@@ -68,7 +68,7 @@ of the big IT concerns in that market.
 That is not a complaint. It just an appeal: Be aware what
 we are doing. We should recognize the simple fact that the costs
 of social networks apps (and all those nice emoticons) are much lower
-than the worth of knowledge our social behavior. We should understand
+than the worth of the knowledge of our social behavior. We should understand
 that bargain first. Than we can continue if we like.
 
 SharkNet is a proof. It is a simple app, not even a sophisticated one.
