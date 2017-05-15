@@ -109,7 +109,9 @@ Expect a proof instead. Expect a software that proofs an alternative.
 * SharkNet can work even without Internet by routing messages over peoples 
 SharkNet instances. That is helpful in regions without an IT communication
 infrastructure (natural disaster, war, ..). 
-* Using lokal networks only leaves no traces in Internet at all.
+* When using lokal networks only, SharkNet leaves no digital traces but
+on the mobiles phones. Observing communications pattern becomes really 
+difficult.
 
 We haven't yet thought about business plans. Social network analysis is not
 an options due to the lack of social network data. We like that :)
