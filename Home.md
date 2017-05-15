@@ -1,6 +1,7 @@
-SharkNet is not a compatition to well-known social network applications.
+SharkNet is not a compatition to well-known social network applications.<br/>
+It is not even sophisticated software and we know a lot of bugs.<br/>
 
-SharkNet is a proof.
+SharkNet is a working proof.
 
 It proofs that a social network can work without a server. 
 It proofs that social networks app can comply to (e.g. privacy) laws
