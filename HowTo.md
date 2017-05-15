@@ -4,7 +4,7 @@ This wiki entry will explain how the SharkNet app can be used and what you can o
 We try to use any communication protocol provided by a mobile phone to exchange data.
 Currently, *four* different technologies are supported (and used): **Mail, Wifi-Direct, Bluetooth and NFC**.
 
-Wifi-Direct, Bluetooth and NFC are technologies to create a spontaneous lokal networks. Those networks have
+Wifi-Direct, Bluetooth and NFC are technologies to create spontaneous lokal networks. Those networks have
 a radius of under a centimeter (NFC) up to a hundred meters (WLAN). Sending data in lokal networks
 requires no IT communication infrastructure (no Internet provider). That means, it is free of
 charge and no digital traces are produced but on the mobiles phones.
