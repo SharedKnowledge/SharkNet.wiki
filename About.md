@@ -61,7 +61,7 @@ of social networks apps (and all those nice emoticons) are much lower
 than the worth of our communication behavior. We should continue doing
 that if we agree with that bargain.
 
-SharkNet is a proof. It is a simple app; not even a sophisticated one.
+SharkNet is a proof. It is a simple app, not even a sophisticated one.
 It has a release number lower than one. We haven't yet managed
 to support emoticons. There a still a lot of bugs in there.
 
