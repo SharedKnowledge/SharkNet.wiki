@@ -1,4 +1,3 @@
-### Chat
 [[/images/chat_list.png|width=300px]]
 [[/images/chat_new.png|width=300px]]  
 If you switch to the Chat Component using the Navigation you will see a list of all Chats sorted by the date of the last received Message. Each Entry will display the Chat image, the Name of the Chat, and the author and the content of the last Message. There are two kind of chats within SharkNet. Group Chats and Chats between two Users. Chats with just a single other User besides you will have the Name and the Image of the other User.
