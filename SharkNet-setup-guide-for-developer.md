@@ -11,7 +11,8 @@
   - [ ] Open a command prompt and navigate to the in step 4 ceated folder of SharkNet
   - [ ] Type and execute the following command: git submodule update --init --recursive --remote
 [[/images/gitcommand.png]]
-  - [ ] Within the SharKNet project, execute the Gradle command: installDebug
+  - [ ] Switch back to Android Studio, click on View -> Tool Windows -> Gradle
+  - [ ] Within the now opened Gradle Explorer, click on the Drop-down list "SharkNet", then click on "Tasks", then click on "install"  then right-click on "installDebug" and click on "Run SharkNet [installDebug]".
   - [ ] You should now be able to run the project (Run ‘app‘)
 
 ## Setting up your mobile phone
