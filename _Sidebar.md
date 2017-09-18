@@ -2,6 +2,7 @@
 [Introduction][Introduction]  
 
 ## Install
+[Setup Guide for SharkNet Developer][setup-developer]
 [How to install][install]  
 [Technologies][Technologies]  
 
@@ -34,3 +35,4 @@
 [Security]: ./Security
 [install-fw]: ./Install-Framework
 [dependencies]: ./Dependencies-and-Structure
+[setup-developer]: ./SharkNet-setup-guide-for-developer
