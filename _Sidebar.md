@@ -2,7 +2,7 @@
 [Introduction][Introduction]  
 
 ## Install
-[Setup Guide for Developer][setup-developer]
+[Setup Guide for Developer][setup-developer]<br>
 [How to install][install]  
 [Technologies][Technologies]  
 
