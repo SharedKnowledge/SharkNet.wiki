@@ -6,13 +6,15 @@
 ## Setting Up SharkNet
   - [ ] Open IntelliJ and checkout the [SharkFW][2] project (NOT SharkNet!)
   - [ ] In IntelliJ click View -> Tool Windows -> Maven Projects
-  - [ ] Within the now opened Maven Projects Explorer, click on the Drop-down list "sharkfw-core", then click on "install" and then on the green arrow. This will install SharkFW to the local maven repository
+  - [ ] Within the now opened Maven Projects Explorer, click on the Drop-down list "sharkfw-core", then click on "install" and then on the green arrow. This will install SharkFW to the local maven repository:
+[[/images/maven.png]]
   - [ ] Open Android Studio and checkout the [SharkNet][3] project 
   - [ ] Open a command prompt and navigate to the in step 4 ceated folder of SharkNet
   - [ ] Type and execute the following command: git submodule update --init --recursive --remote
 [[/images/gitcommand.png]]
   - [ ] Switch back to Android Studio, click on View -> Tool Windows -> Gradle
-  - [ ] Within the now opened Gradle Explorer, click on the Drop-down list "SharkNet", then click on "Tasks", then click on "install",  then double-click on "installDebug".
+  - [ ] Within the now opened Gradle Explorer, click on the Drop-down list "SharkNet", then click on "Tasks", then click on "install",  then double-click on "installDebug":
+[[/images/gradle.png]]
   - [ ] You should now be able to run the project (Run ‘app‘)
 
 ## Setting up your mobile phone
