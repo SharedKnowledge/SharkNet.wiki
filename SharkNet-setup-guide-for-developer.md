@@ -7,7 +7,7 @@
   - [ ] Open IntelliJ and checkout the [SharkFW][2] project (NOT SharkNet!)
   - [ ] In IntelliJ click View -> Tool Windows -> Maven Projects
   - [ ] Within the now opened Maven Projects Explorer, click on the Drop-down list "sharkfw-core", then click on "install" and then on the green arrow. This will install SharkFW to the local maven repository
-  - [ ] Open Android Studio and checkout the SharkNet project 
+  - [ ] Open Android Studio and checkout the [SharkNet][3] project 
   - [ ] Open a command prompt and navigate to the in step 4 ceated folder of SharkNet
   - [ ] Type and execute the following command: git submodule update --init --recursive –remote
   - [ ] Within the SharKNet project, execute the Gradle command: installDebug
