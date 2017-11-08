@@ -12,7 +12,9 @@
   - [ ] Open a command prompt and navigate to the in step 4 ceated folder of SharkNet
   - [ ] Type and execute the following command: git submodule update --init --recursive --remote
 [[/images/gitcommand.png]]
-  - [ ] Switch back to Android Studio, click on View -> Tool Windows -> Gradle
+  - [ ] Switch back to Android Studio and you should get the message "Unregistered VCS root detected" in the bottom right. Click "Add root" to add the submodule to the version control configuration of Android Studio. This allows you to commit changes to the api submodule.
+  - [ ] Open a command prompt in the "SharkNet-Api-Android" folder (which is located inside the SharkNet folder) and execute the following command: git checkout master
+  - [ ] Go back to Android Studio, click on View -> Tool Windows -> Gradle
   - [ ] Within the now opened Gradle Explorer, click on the Drop-down list "SharkNet", then click on "Tasks", then click on "install",  then double-click on "installDebug":
 [[/images/gradle.png|width=300px]]
   - [ ] You should now be able to run the project (Run ‘app‘)
